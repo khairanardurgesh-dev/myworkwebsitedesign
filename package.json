@@ -1,0 +1,21 @@
+{
+  "name": "premium-real-estate-demo",
+  "version": "1.0.0",
+  "description": "Premium demo website for Indian Real Estate Developers & Builders",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["real-estate", "india", "premium", "demo"],
+  "author": "Web Developer",
+  "license": "MIT"
+}
